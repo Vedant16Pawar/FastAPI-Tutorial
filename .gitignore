@@ -1,2 +1,7 @@
-__pycache__
-fastapi-env
+fastapi-env/
+venv/
+.env
+__pycache__/
+*.pyc
+*.db
+.vscode/
